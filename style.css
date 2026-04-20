@@ -55,3 +55,7 @@ button:hover{
 canvas{
   margin-top: 20px;
 }
+#repoChart{
+  width: 500px;   
+  height: 150px;  
+}
