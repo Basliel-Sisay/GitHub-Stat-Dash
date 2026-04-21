@@ -11,7 +11,7 @@ This dashboard allows users to enter any public GitHub repository path and insta
 * **API:** GitHub REST API
 * **Styling:** Custom CSS with Flexbox for responsive card layouts
 
-## 📁 File Structure
+##  File Structure
 ```text
 GitHub-Stat-Dash/
 ├── index.html    # Skeleton and Chart.js integration
